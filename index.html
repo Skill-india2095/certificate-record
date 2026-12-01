@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Independent certificate information page for a National Trade Certificate record.">
+<title>Certificate Record | Independent Portal</title>
+<style>
+:root{--navy:#123b5b;--navy2:#0d2e49;--gold:#c5a45b;--ink:#202b35;--muted:#5d6b78;--line:#d8e0e7;--bg:#f1f4f7;--white:#fff;--green:#176b46}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Arial,Helvetica,sans-serif}
+.topbar{background:var(--navy2);color:#fff;padding:8px 18px;font-size:12px;text-align:right}
+header{background:var(--navy);color:#fff;border-bottom:5px solid var(--gold)}
+.head{max-width:1100px;margin:auto;padding:22px 18px;display:flex;align-items:center;gap:16px}
+.seal{width:54px;height:54px;border:1px solid #ffffff80;border-radius:50%;display:grid;place-items:center;font-size:25px;flex:none}
+.brand{font-family:Georgia,serif;font-size:clamp(19px,3vw,27px);font-weight:bold;line-height:1.2}
+.subbrand{font-size:12px;color:#e1eaf1;margin-top:5px;letter-spacing:.25px}
+.nav{background:#fff;border-bottom:1px solid var(--line)}
+.navinner{max-width:1100px;margin:auto;padding:10px 18px;color:#31495e;font-size:13px}
+main{max-width:1100px;margin:20px auto;padding:0 14px 38px}
+.notice{background:#fff8e8;border:1px solid #e5d39f;color:#604d1d;padding:12px 15px;border-radius:5px;font-size:13px;margin-bottom:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:5px;margin:15px 0;box-shadow:0 2px 7px #18334a0a;padding:20px}
+h1{font: bold 23px Georgia,serif;color:var(--navy);margin:0 0 15px}
+h2{font: bold 19px Georgia,serif;color:var(--navy);border-bottom:1px solid var(--line);padding-bottom:9px;margin:0 0 14px}
+.lookup{display:flex;gap:10px;flex-wrap:wrap}
+input{flex:1;min-width:230px;padding:12px;border:1px solid #aab8c5;border-radius:4px;font-size:16px}
+button,.btn{background:var(--navy);color:white;border:0;border-radius:4px;padding:11px 16px;font-weight:bold;text-decoration:none;cursor:pointer;display:inline-block}
+.btn.alt{background:#fff;color:var(--navy);border:1px solid var(--navy)}
+#error{display:none;color:#a32626;font-weight:bold;margin-top:10px}
+#record{display:none}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+.item{padding:9px 0;border-bottom:1px solid #edf0f3;overflow-wrap:anywhere}
+.label{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.55px}
+.value{font-weight:600}
+.pill{display:inline-block;padding:4px 9px;border-radius:3px;background:#edf4f8;color:#244b67;font-size:12px;font-weight:bold}
+.actions{display:flex;gap:10px;flex-wrap:wrap}
+.small{font-size:12px;color:var(--muted)}
+footer{background:#e7edf2;text-align:center;padding:18px;color:#536474;font-size:12px;border-top:1px solid var(--line)}
+@media(max-width:650px){.head{align-items:flex-start}.seal{width:44px;height:44px}.grid{grid-template-columns:1fr}.card{padding:15px}.lookup button{width:100%}}
+</style>
+</head>
+<body>
+<div class="topbar">Independent Certificate Information Service</div>
+<header><div class="head">
+  <div class="seal" aria-hidden="true">▦</div>
+  <div><div class="brand">Certificate Information Portal</div>
+  <div class="subbrand">National Trade Certificate · Craftsmen Training Scheme</div></div>
+</div></header>
+<div class="nav"><div class="navinner">Home &nbsp;›&nbsp; Certificate Information &nbsp;›&nbsp; Record Lookup</div></div>
+<main>
+<div class="notice"><strong>Independent portal notice:</strong> This page is privately prepared from a user-supplied certificate. It is not the Skill India Digital Hub, Government of India, DGT, NCVT MIS, or the issuing institute. It does not independently authenticate or certify this record. Use the official verification service for authoritative confirmation.</div>
+<section class="card">
+  <h1>Certificate Record Search</h1>
+  <p>Enter the Registration Number or Certificate Number printed on the certificate.</p>
+  <form id="lookupForm" class="lookup">
+    <input id="lookupNo" type="text" autocomplete="off" placeholder="Registration Number / Certificate Number" aria-label="Registration Number or Certificate Number" required>
+    <button type="submit">Search</button>
+  </form>
+  <div id="error" role="alert">No matching record found. Check the number and try again.</div>
+</section>
+<div id="record">
+<section class="card">
+  <h2>Candidate & Certificate Details</h2>
+  <div class="grid">
+    <div class="item"><span class="label">Candidate Name</span><span class="value">MD SHADAB ANSARI</span></div>
+    <div class="item"><span class="label">Registration Number</span><span class="value">R330829006346</span></div>
+    <div class="item"><span class="label">Certificate Number</span><span class="value">322920000133502</span></div>
+    <div class="item"><span class="label">Date of Birth</span><span class="value">01 January 2003</span></div>
+    <div class="item"><span class="label">Father's Name</span><span class="value">MD KALAM ANSARI</span></div>
+    <div class="item"><span class="label">Mother's Name</span><span class="value">ISHARAT BANO</span></div>
+    <div class="item"><span class="label">Name of Institute</span><span class="value">PRACHI PRIVATE ITI, JAMUI, BIHAR</span></div>
+    <div class="item"><span class="label">Institute Code</span><span class="value">PR10000355</span></div>
+    <div class="item"><span class="label">Institute Address</span><span class="value">New Islampur, Pandarpala, Dhanbad, Post B' Polytechnic</span></div>
+    <div class="item"><span class="label">District</span><span class="value">DHANBAD</span></div>
+    <div class="item"><span class="label">State</span><span class="value">JHARKHAND</span></div>
+    <div class="item"><span class="label">Trade</span><span class="value">ELECTRICIAN (NSQF)</span></div>
+    <div class="item"><span class="label">NSQF Level</span><span class="value">5</span></div>
+    <div class="item"><span class="label">Training Duration</span><span class="value">2 Years</span></div>
+    <div class="item"><span class="label">Admission Session</span><span class="value">August 2019</span></div>
+    <div class="item"><span class="label">AITT Examination Month / Year</span><span class="value">July 2021</span></div>
+    <div class="item"><span class="label">Certificate Issue Date</span><span class="value">27 February 2022</span></div>
+  </div>
+  <p class="small">The supplied one-page PDF contains the National Trade Certificate only. No consolidated marksheet or subject-wise marks were supplied, so no marks or result have been added.</p>
+</section>
+<section class="card">
+  <h2>Original Certificate Document</h2>
+  <p>Open the original PDF supplied for this record.</p>
+  <div class="actions">
+    <a class="btn" href="SHADAB_ANSARI_NATIONAL_TRADE_CERTIFICATE.pdf" target="_blank" rel="noopener">View Original Certificate PDF</a>
+    <a class="btn alt" href="SHADAB_ANSARI_NATIONAL_TRADE_CERTIFICATE.pdf" download>Download PDF</a>
+  </div>
+</section>
+<section class="card">
+  <h2>Official Verification</h2>
+  <p>For authoritative verification, visit the official Skill India Digital Hub / DGT service. This independent page does not produce an official verification result.</p>
+  <div class="actions">
+    <a class="btn" href="https://dgt.skillindiadigital.gov.in/" target="_blank" rel="noopener">Open Official DGT / SIDH Portal</a>
+    <a class="btn alt" href="https://bharatskills.gov.in/Home/ValidCertificate" target="_blank" rel="noopener">Bharat Skills Certificate Verification</a>
+  </div>
+</section>
+</div>
+</main>
+<footer>Independent Certificate Information Portal · Not an official government website</footer>
+<script>
+document.getElementById('lookupForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  const v=document.getElementById('lookupNo').value.trim().toUpperCase().replace(/\\s+/g,'');
+  const ok=v==='R330829006346'||v==='322920000133502';
+  document.getElementById('record').style.display=ok?'block':'none';
+  document.getElementById('error').style.display=ok?'none':'block';
+  if(ok)document.getElementById('record').scrollIntoView({behavior:'smooth',block:'start'});
+});
+</script>
+</body></html>
